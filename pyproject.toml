@@ -1,0 +1,10 @@
+[project]
+name = 'receipt-parser'
+version = '0.1.0'
+description = 'Parse transaction receipts and summarize gas used and log counts.'
+authors = [{ name = 'Cole Bennett' }]
+requires-python = '>=3.10'
+license = { text = 'MIT' }
+
+[project.scripts]
+receipt = 'receipt_parser:main'
